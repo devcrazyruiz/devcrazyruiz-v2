@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cream: #fbf6ec;
+  --cream-dark: #f3ead8;
+  --ink: #1b1b1f;
+  --brand: #f26b21;
+  --brand-deep: #9a3a0c;
+  --sky: #7cc4e8;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-ink: var(--ink);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-sky: var(--sky);
+  --font-heading: var(--font-instrument), serif;
+  --font-body: var(--font-nunito), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+}
+
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(27, 27, 31, 0.2) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.outline-num {
+  -webkit-text-stroke: 2px var(--brand);
+  color: transparent;
+}
+
+/* ---------- Animations ---------- */
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes float-cursor {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(10px, -8px); }
+}
+@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-box {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(242, 107, 33, 0.35); }
+  50% { box-shadow: 0 0 0 6px rgba(242, 107, 33, 0); }
+}
+
+.spin-slow { animation: spin-slow 18s linear infinite; }
+.float-cursor { animation: float-cursor 4s ease-in-out infinite; }
+.cursor { animation: blink 1s step-end infinite; }
+.pulse-box { animation: pulse-box 2.4s ease-in-out infinite; }
+.hero-in { animation: fade-up 0.8s ease both; }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .spin-slow, .float-cursor, .cursor, .pulse-box, .hero-in { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
 }
