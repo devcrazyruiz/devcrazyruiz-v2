@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main className="mx-auto max-w-5xl px-5">{children}</main>
         <footer className="mono-label mx-auto max-w-5xl px-5 py-10 opacity-70">
-          © {new Date().getFullYear()} devcrazyruiz · Nairobi
+          © 2026 devcrazyruiz · Nairobi
         </footer>
       </body>
     </html>
