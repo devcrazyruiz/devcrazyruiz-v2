@@ -11,7 +11,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = getProjectBySlug(slug);
-  return { title: p ? `${p.title} | devcrazyruiz` : "Project" };
+  if (!p) return { title: "Project" };
+  return {
+    title: p.title,
+    description: p.summary || p.description,
+    alternates: { canonical: `/projects/${p.slug}` },
+  };
 }
 
 export default async function ProjectPage({ params }) {
