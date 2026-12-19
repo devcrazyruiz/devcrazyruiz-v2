@@ -36,7 +36,7 @@ export default function HeroEditor() {
 
         <h1 className="relative mt-5 font-heading text-[4.2rem] uppercase leading-[0.9] tracking-tight sm:text-8xl">
           <span className="hero-in block">Building</span>
-          <span className="hero-in relative my-1 block w-fit" style={{ animationDelay: "150ms" }}>
+          <span className="hero-in relative my-8 block w-fit" style={{ animationDelay: "150ms" }}>
             <span className="pulse-box relative inline-block border border-brand px-2 normal-case italic text-brand">
               digital
               <i className="absolute -left-[5px] -top-[5px] h-[9px] w-[9px] border border-brand bg-white" />
@@ -51,7 +51,7 @@ export default function HeroEditor() {
           <span className="hero-in block" style={{ animationDelay: "300ms" }}>Products</span>
         </h1>
 
-        <div className="float-cursor absolute right-4 top-[11.5rem] z-10 w-48 rounded-2xl border border-ink/10 bg-white p-4 shadow-lg sm:right-12">
+        <div className="float-cursor absolute right-4 top-[18.5rem] z-10 w-48 rounded-2xl border border-ink/10 bg-white p-4 shadow-lg sm:right-12">
           <p className="mono-label opacity-60">Fill</p>
           <div className="mt-3 flex gap-2">
             {swatches.map((c, i) => (
@@ -68,7 +68,7 @@ export default function HeroEditor() {
           </span>
         </div>
 
-        <p className="mono-label mt-24 text-brand">Ruiz · Full-stack developer</p>
+        <p className="mono-label mt-48 text-brand">Ruiz · Full-stack developer</p>
         <p className="mt-3 text-2xl leading-snug">
           I turn ideas into fast, practical web apps through clean code, thoughtful design and the MERN stack.
         </p>

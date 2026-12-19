@@ -16,19 +16,19 @@
   --color-brand: var(--brand);
   --color-brand-deep: var(--brand-deep);
   --color-sky: var(--sky);
-  --font-heading: var(--font-instrument), serif;
-  --font-body: var(--font-nunito), sans-serif;
-  --font-mono: var(--font-space-mono), monospace;
+  --font-heading: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
 }
 
 body {
   background: var(--cream);
   color: var(--ink);
-  font-family: var(--font-body);
+  font-family: 'Nunito Sans', system-ui, sans-serif;
 }
 
 .mono-label {
-  font-family: var(--font-mono);
+  font-family: 'Space Mono', ui-monospace, monospace;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   font-size: 0.72rem;
