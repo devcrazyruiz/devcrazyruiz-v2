@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import HeroEditor from "@/components/HeroEditor";
+import Hero from "@/components/Hero";
 import RotatingBadge from "@/components/RotatingBadge";
 import ProjectCard from "@/components/ProjectCard";
 import About from "@/components/About";
@@ -27,23 +27,7 @@ const contacts = [
 export default function Home() {
   return (
     <>
-      <section className="py-8">
-        <HeroEditor />
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="/#projects"
-            className="mono-label flex items-center justify-between gap-6 rounded-full bg-ink px-8 py-5 text-cream transition hover:-translate-y-1"
-          >
-            Explore my work <span>↓</span>
-          </Link>
-          <Link
-            href="/#contact"
-            className="mono-label flex items-center justify-between gap-6 rounded-full border border-ink px-8 py-5 transition hover:-translate-y-1 hover:bg-ink hover:text-cream"
-          >
-            Let's connect <span>↗</span>
-          </Link>
-        </div>
-      </section>
+      <Hero />
 
       <About />
 
