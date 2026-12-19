@@ -3,6 +3,7 @@ import Reveal from "@/components/Reveal";
 import HeroEditor from "@/components/HeroEditor";
 import RotatingBadge from "@/components/RotatingBadge";
 import ProjectCard from "@/components/ProjectCard";
+import About from "@/components/About";
 import { projects } from "@/lib/projects";
 
 const contacts = [
@@ -43,6 +44,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <About />
 
       <section id="projects" className="pt-16">
         <Reveal>
