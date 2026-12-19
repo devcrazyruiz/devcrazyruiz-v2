@@ -10,7 +10,7 @@ export default function Hero() {
   const stats = [
     [String(projects.length), "Projects built"],
     ["MERN", "Core stack"],
-    ["2025", "MYC Tech certified"],
+    ["2026", "MYC Tech certified"],
   ];
 
   return (

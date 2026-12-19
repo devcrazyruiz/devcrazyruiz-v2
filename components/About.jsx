@@ -8,7 +8,7 @@ const facts = [
   ["Based in", "Nairobi, Kenya"],
   ["Role", "Full-stack developer · Freelance"],
   ["Focus", "MERN stack"],
-  ["Certified", "MYC Tech · 2025"],
+  ["Certified", "MYC Tech · 2026"],
 ];
 
 export default function About() {
