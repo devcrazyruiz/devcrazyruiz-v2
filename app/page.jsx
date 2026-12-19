@@ -5,6 +5,24 @@ import RotatingBadge from "@/components/RotatingBadge";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/lib/projects";
 
+const contacts = [
+  {
+    label: "WhatsApp",
+    value: "+254 700 412 873",
+    href: "https://wa.me/254700412873?text=Hi%20Ruiz%2C%20I%20saw%20your%20portfolio",
+  },
+  {
+    label: "Email",
+    value: "gakioruiz@gmail.com",
+    href: "mailto:gakioruiz@gmail.com",
+  },
+  {
+    label: "GitHub",
+    value: "github.com/devcrazyruiz",
+    href: "https://github.com/devcrazyruiz",
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -52,7 +70,29 @@ export default function Home() {
           <h2 className="mt-3 font-heading text-6xl uppercase leading-none">
             Let's build <span className="italic normal-case text-brand">something.</span>
           </h2>
-          <p className="mt-5 text-xl opacity-70">TODO: add your email / WhatsApp / GitHub links here.</p>
+          <p className="mt-5 text-xl opacity-70">
+            Have a project in mind? Message me and let's talk.
+          </p>
+
+          <div className="mt-10 border-t border-ink/15">
+            {contacts.map((c) => (
+              <a
+                key={c.label}
+                href={c.href}
+                target={c.href.startsWith("http") ? "_blank" : undefined}
+                rel="noreferrer"
+                className="group flex items-center justify-between gap-4 border-b border-ink/15 py-6 transition hover:pl-2"
+              >
+                <span>
+                  <span className="mono-label block opacity-60">{c.label}</span>
+                  <span className="mt-1 block break-all text-xl sm:text-2xl">{c.value}</span>
+                </span>
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand text-xl text-white transition group-hover:rotate-45">
+                  ↗
+                </span>
+              </a>
+            ))}
+          </div>
         </Reveal>
       </section>
     </>
